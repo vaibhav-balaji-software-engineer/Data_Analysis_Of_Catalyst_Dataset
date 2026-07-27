@@ -1,5 +1,3 @@
-# Data_Analysis_Of_Catalyst_Dataset
-
 # Hydrogen Catalyst Dataset Analysis and Feature Engineering
 
 ## Overview
